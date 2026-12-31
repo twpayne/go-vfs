@@ -70,7 +70,6 @@ linters:
     - reassign
     - recvcheck
     - revive
-    - revive
     - rowserrcheck
     - sloglint
     - spancheck
