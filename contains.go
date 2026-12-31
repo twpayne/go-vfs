@@ -50,8 +50,7 @@ func Contains(fileSystem Stater, p, prefix string) (bool, error) {
 				}
 			}
 			// Ignore some syscall.Errnos.
-			var syscallErrno syscall.Errno
-			if errors.As(err, &syscallErrno) {
+			if syscallErrno, ok := errors.AsType[syscall.Errno](err); ok {
 				if _, ignore := ignoreErrnoInContains[syscallErrno]; ignore {
 					goto TryParent
 				}
