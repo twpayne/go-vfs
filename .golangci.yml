@@ -4,37 +4,47 @@ linters:
     - asciicheck
     - bidichk
     - bodyclose
+    - canonicalheader
     - containedctx
     - contextcheck
+    - copyloopvar
     - decorder
     - dogsled
     - dupl
     - dupword
     - durationcheck
+    - embeddedstructfieldcheck
     - err113
     - errchkjson
     - errname
     - errorlint
     - exhaustive
+    - exptostd
+    - fatcontext
     - forbidigo
     - forcetypeassert
+    - funcorder
     - ginkgolinter
     - gocheckcompilerdirectives
+    - gochecknoglobals
     - gochecksumtype
-    - goconst
     - gocritic
     - gocyclo
+    - godoclint
     - godot
     - godox
     - goheader
     - gomoddirectives
-    - gomodguard
+    - gomodguard_v2
     - goprintffuncname
     - gosec
     - gosmopolitan
     - grouper
+    - iface
     - importas
     - inamedparam
+    - intrange
+    - iotamixing
     - ireturn
     - lll
     - loggercheck
@@ -42,9 +52,11 @@ linters:
     - makezero
     - mirror
     - misspell
+    - modernize
     - musttag
     - nakedret
     - nilerr
+    - nilnesserr
     - nilnil
     - noctx
     - nolintlint
@@ -56,6 +68,9 @@ linters:
     - promlinter
     - protogetter
     - reassign
+    - recvcheck
+    - revive
+    - revive
     - rowserrcheck
     - sloglint
     - spancheck
@@ -63,28 +78,21 @@ linters:
     - staticcheck
     - tagalign
     - tagliatelle
+    - testableexamples
     - testifylint
     - testpackage
     - thelper
     - unconvert
     - unparam
     - usestdlibvars
+    - usetesting
     - wastedassign
     - whitespace
-    - canonicalheader
     - zerologlint
-    - embeddedstructfieldcheck
-    - exptostd
-    - fatcontext
-    - funcorder
-    - iface
-    - intrange
-    - nilnesserr
-    - usetesting
-    - recvcheck
-    - revive
   disable:
+    - arangolint
     - asasalint
+    - clickhouselint
     - cyclop
     - depguard
     - exhaustruct
@@ -92,10 +100,12 @@ linters:
     - gochecknoglobals
     - gochecknoinits
     - gocognit
+    - goconst
     - interfacebloat
     - mnd
     - nestif
     - nlreturn
+    - paralleltest
     - paralleltest
     - revive
     - testableexamples
@@ -136,7 +146,10 @@ formatters:
         - prefix(github.com/twpayne/go-vfs)
     gofumpt:
       module-path: github.com/twpayne/go-vfs
-      extra-rules: true
+      extra:
+        balance-calls: true
+        clothe-returns: true
+        group-params: true
     goimports:
       local-prefixes:
         - github.com/twpayne/go-vfs

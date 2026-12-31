@@ -1,6 +1,6 @@
 module github.com/twpayne/go-vfs/v5
 
-go 1.22
+go 1.26
 
 require (
 	github.com/alecthomas/assert/v2 v2.6.0
